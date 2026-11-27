@@ -1,106 +1,113 @@
 [
-  {
-    "id": "2026-11-03-ig-reels",
-    "media_id": "18120986821967915",
-    "publicado_em": "2026-11-03T12:01:33-03:00"
-  },
-  {
-    "id": "2026-11-04-ig-estatico",
-    "media_id": "18116167784582527",
-    "publicado_em": "2026-11-04T12:00:40-03:00"
-  },
-  {
-    "id": "2026-11-05-ig-carrossel",
-    "media_id": "18092151848689401",
-    "publicado_em": "2026-11-05T12:01:04-03:00"
-  },
-  {
-    "id": "2026-11-06-ig-reels",
-    "media_id": "18122834366472353",
-    "publicado_em": "2026-11-06T12:00:57-03:00"
-  },
-  {
-    "id": "2026-11-10-ig-post-erp",
-    "media_id": "18001391634010624",
-    "publicado_em": "2026-11-10T12:15:41-03:00"
-  },
-  {
-    "id": "2026-11-10-ig-visita-naus",
-    "media_id": "18033781382682069",
-    "publicado_em": "2026-11-10T14:51:51-03:00"
-  },
-  {
-    "id": "2026-11-11-ig-carrossel",
-    "media_id": "18120203836802122",
-    "publicado_em": "2026-11-11T12:00:53-03:00"
-  },
-  {
-    "id": "2026-11-12-ig-visita-oad",
-    "media_id": "18223565779349637",
-    "publicado_em": "2026-11-12T07:40:34-03:00"
-  },
-  {
-    "id": "2026-11-12-ig-post-erp",
-    "media_id": "18108007370371953",
-    "publicado_em": "2026-11-12T12:00:40-03:00"
-  },
-  {
-    "id": "2026-11-13-ig-visita-gpc",
-    "media_id": "18121902698051579",
-    "publicado_em": "2026-11-13T07:40:37-03:00"
-  },
-  {
-    "id": "2026-11-13-ig-preco",
-    "media_id": "17989282865887128",
-    "publicado_em": "2026-11-13T12:00:43-03:00"
-  },
-  {
-    "id": "2026-11-14-ig-cliente",
-    "media_id": "18127667380698688",
-    "publicado_em": "2026-11-14T12:00:43-03:00"
-  },
-  {
-    "id": "2026-11-16-ig-reforma-carrossel",
-    "media_id": "18420089974084372",
-    "publicado_em": "2026-11-16T12:01:03-03:00"
-  },
-  {
-    "id": "2026-11-17-ig-ret-carrossel",
-    "media_id": "18160357588563608",
-    "publicado_em": "2026-11-17T12:01:04-03:00"
-  },
-  {
-    "id": "2026-11-18-ig-cliente-v1-apagado",
-    "media_id": "",
-    "link": "https://www.instagram.com/p/Df5ChHKncsV/",
-    "publicado_em": "2026-11-18T14:31-03:00",
-    "obs": "publicado manualmente e apagado pela Ana (fora do guia, letras grandes); será refeito"
-  },
-  {
-    "id": "2026-11-18-ig-cliente-v2-apagado",
-    "media_id": "",
-    "link": "https://www.instagram.com/p/Df5EOl5HSZE/",
-    "publicado_em": "2026-11-18T14:41-03:00",
-    "obs": "apagado pela Ana: subiu cortado em 1:1 (padrao do instagram.com)"
-  },
-  {
-    "id": "2026-11-18-ig-cliente",
-    "media_id": "",
-    "link": "https://www.instagram.com/p/Df5EpdNnTez/",
-    "publicado_em": "2026-11-18T14:45-03:00",
-    "obs": "v3 em 1080x1440 (3:4), corte Original, manual pelo instagram.com"
-  },
-  {
-    "id": "2026-11-19-ig-teaser-homologa",
-    "media_id": "Df77yX2p3t1",
-    "publicado_em": "2026-11-19T20:27:44.485Z",
-    "obs": "apagado pela Ana: repetia \"a gente\"; substituído pelo Df79Yx2AXhr"
-  },
-  {
-    "id": "2026-11-19-ig-teaser-homologa-v2",
-    "media_id": "",
-    "link": "https://www.instagram.com/p/Df79Yx2AXhr/",
-    "publicado_em": "2026-11-19T20:40:52.786Z",
-    "obs": "teaser da dgenny homologa, v2 sem repetir \"a gente\", manual pelo instagram.com"
-  }
+ {
+  "id": "2026-11-03-ig-reels",
+  "media_id": "18120986821967915",
+  "publicado_em": "2026-11-03T12:01:33-03:00"
+ },
+ {
+  "id": "2026-11-04-ig-estatico",
+  "media_id": "18116167784582527",
+  "publicado_em": "2026-11-04T12:00:40-03:00"
+ },
+ {
+  "id": "2026-11-05-ig-carrossel",
+  "media_id": "18092151848689401",
+  "publicado_em": "2026-11-05T12:01:04-03:00"
+ },
+ {
+  "id": "2026-11-06-ig-reels",
+  "media_id": "18122834366472353",
+  "publicado_em": "2026-11-06T12:00:57-03:00"
+ },
+ {
+  "id": "2026-11-10-ig-post-erp",
+  "media_id": "18001391634010624",
+  "publicado_em": "2026-11-10T12:15:41-03:00"
+ },
+ {
+  "id": "2026-11-10-ig-visita-naus",
+  "media_id": "18033781382682069",
+  "publicado_em": "2026-11-10T14:51:51-03:00"
+ },
+ {
+  "id": "2026-11-11-ig-carrossel",
+  "media_id": "18120203836802122",
+  "publicado_em": "2026-11-11T12:00:53-03:00"
+ },
+ {
+  "id": "2026-11-12-ig-visita-oad",
+  "media_id": "18223565779349637",
+  "publicado_em": "2026-11-12T07:40:34-03:00"
+ },
+ {
+  "id": "2026-11-12-ig-post-erp",
+  "media_id": "18108007370371953",
+  "publicado_em": "2026-11-12T12:00:40-03:00"
+ },
+ {
+  "id": "2026-11-13-ig-visita-gpc",
+  "media_id": "18121902698051579",
+  "publicado_em": "2026-11-13T07:40:37-03:00"
+ },
+ {
+  "id": "2026-11-13-ig-preco",
+  "media_id": "17989282865887128",
+  "publicado_em": "2026-11-13T12:00:43-03:00"
+ },
+ {
+  "id": "2026-11-14-ig-cliente",
+  "media_id": "18127667380698688",
+  "publicado_em": "2026-11-14T12:00:43-03:00"
+ },
+ {
+  "id": "2026-11-16-ig-reforma-carrossel",
+  "media_id": "18420089974084372",
+  "publicado_em": "2026-11-16T12:01:03-03:00"
+ },
+ {
+  "id": "2026-11-17-ig-ret-carrossel",
+  "media_id": "18160357588563608",
+  "publicado_em": "2026-11-17T12:01:04-03:00"
+ },
+ {
+  "id": "2026-11-18-ig-cliente-v1-apagado",
+  "media_id": "",
+  "link": "https://www.instagram.com/p/Df5ChHKncsV/",
+  "publicado_em": "2026-11-18T14:31-03:00",
+  "obs": "publicado manualmente e apagado pela Ana (fora do guia, letras grandes); será refeito"
+ },
+ {
+  "id": "2026-11-18-ig-cliente-v2-apagado",
+  "media_id": "",
+  "link": "https://www.instagram.com/p/Df5EOl5HSZE/",
+  "publicado_em": "2026-11-18T14:41-03:00",
+  "obs": "apagado pela Ana: subiu cortado em 1:1 (padrao do instagram.com)"
+ },
+ {
+  "id": "2026-11-18-ig-cliente",
+  "media_id": "",
+  "link": "https://www.instagram.com/p/Df5EpdNnTez/",
+  "publicado_em": "2026-11-18T14:45-03:00",
+  "obs": "v3 em 1080x1440 (3:4), corte Original, manual pelo instagram.com"
+ },
+ {
+  "id": "2026-11-19-ig-teaser-homologa",
+  "media_id": "Df77yX2p3t1",
+  "publicado_em": "2026-11-19T20:27:44.485Z",
+  "obs": "apagado pela Ana: repetia \"a gente\"; substituído pelo Df79Yx2AXhr"
+ },
+ {
+  "id": "2026-11-19-ig-teaser-homologa-v2",
+  "media_id": "",
+  "link": "https://www.instagram.com/p/Df79Yx2AXhr/",
+  "publicado_em": "2026-11-19T20:40:52.786Z",
+  "obs": "teaser da dgenny homologa, v2 sem repetir \"a gente\", manual pelo instagram.com"
+ },
+ {
+  "id": "2026-11-28-ig-cliente",
+  "media_id": "",
+  "link": "https://www.instagram.com/p/DgQDvy7M4hL/",
+  "publicado_em": "2026-11-27T13:00-03:00",
+  "obs": "antecipado para 27/11, arte nova (v2), corte Original 4:5, manual pelo instagram.com"
+ }
 ]
