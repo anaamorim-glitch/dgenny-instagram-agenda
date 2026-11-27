@@ -140,17 +140,6 @@
   "imagem": "nov-dez/midia/2026-11-14_ig_cliente.jpg"
  },
  {
-  "id": "2026-11-16-ig-case-lc-reels",
-  "data": "2026-11-16",
-  "hora": "12:00",
-  "tipo": "reels",
-  "video": "nov-dez/midia/2026-11-16_ig_reels_case-lc-ordens-de-compra.mp4",
-  "capa": "nov-dez/midia/2026-11-16_ig_reels_case-lc-ordens-de-compra_capa.jpg",
-  "legenda": "Antes da dgenny, o time de compras da LC Engenharia gerava cerca de 80 ordens de compra por semana.\n\nNa primeira semana com a dgenny, foram 150. Hoje são entre 160 e 180, em 40 obras espalhadas por Mato Grosso do Sul.\n\nO case completo está no nosso blog. Link na bio.\n\n#dgenny #comprasnaconstrucao #construcaocivil #fornecedores",
-  "titulo": "De 80 para 180 ordens de compra por semana",
-  "pausado": true
- },
- {
   "id": "2026-11-16-ig-reforma-carrossel",
   "data": "2026-11-16",
   "hora": "12:00",
@@ -240,17 +229,6 @@
   "titulo": "Story: a dgenny estará presente no Conexão CBIC, 1º/12, Brasília"
  },
  {
-  "id": "2026-11-23-ig-case-lc-reels",
-  "data": "2026-11-23",
-  "hora": "12:00",
-  "tipo": "reels",
-  "video": "nov-dez/midia/2026-11-23_ig_reels_case-lc-250-vezes.mp4",
-  "capa": "nov-dez/midia/2026-11-23_ig_reels_case-lc-250-vezes_capa.jpg",
-  "legenda": "Uma lista de 50 itens. Cinco fornecedores. 250 lançamentos manuais no sistema.\n\nEra assim que o time da LC Engenharia montava cada mapa de cotação. Hoje a dgenny lê as propostas e monta o mapa sozinha, direto no Sienge.\n\nO comprador volta a fazer o que importa: escolher e pedir condição melhor ao fornecedor.\n\n#dgenny #comprasnaconstrucao #mapadecotacao #sienge",
-  "titulo": "250 vezes digitando a mesma coisa",
-  "pausado": true
- },
- {
   "id": "2026-11-24-ig-post-erp",
   "data": "2026-11-24",
   "hora": "12:00",
@@ -277,6 +255,15 @@
   ]
  },
  {
+  "id": "2026-11-25-ig-story-blog-ornecedor-define-custo-compra",
+  "data": "2026-11-25",
+  "hora": "12:05",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/2026-11-25_ig_story_blog_fornecedor-define-custo-compra.jpg",
+  "legenda": "",
+  "titulo": "Story: novo no blog, undefined (dgenny.com.br/blog/ornecedor-define-custo-compra)"
+ },
+ {
   "id": "2026-11-26-ig-post-erp",
   "data": "2026-11-26",
   "hora": "12:00",
@@ -284,32 +271,6 @@
   "imagem": "nov-dez/midia/2026-11-26_ig_post_erp.jpg",
   "legenda": "Muita ferramenta diz que integra e, no fim, entrega um arquivo para importar. Aí alguém do time confere tudo e lança de novo.\n\nNa dgenny, a cotação sai do ERP, passa pelos fornecedores no WhatsApp e volta pronta. Funciona com Sienge, TOTVS, Senior e UAU.\n\n#dgenny #compras #suprimentos #construtora",
   "titulo": "Integrar com ERP não é exportar planilha"
- },
- {
-  "id": "2026-11-27-ig-case-lc-reels",
-  "data": "2026-11-27",
-  "hora": "12:00",
-  "tipo": "reels",
-  "video": "nov-dez/midia/2026-11-27_ig_reels_case-lc-fornecedor-e-a-ia.mp4",
-  "capa": "nov-dez/midia/2026-11-27_ig_reels_case-lc-fornecedor-e-a-ia_capa.jpg",
-  "legenda": "Pergunta que sempre aparece: o fornecedor responde quando quem pede o preço é uma IA?\n\nNa LC Engenharia aconteceram as duas coisas. Um vendedor deixava a IA para depois. Outro passou a responder a dgenny mais rápido do que respondia ao comprador, porque quem responde primeiro vende primeiro.\n\nE você, como acha que seus fornecedores reagiriam?\n\n#dgenny #fornecedores #ia #comprasnaconstrucao",
-  "titulo": "O fornecedor responde para a IA?",
-  "pausado": true
- },
- {
-  "id": "2026-11-27-ig-ret-carrossel",
-  "data": "2026-11-27",
-  "hora": "12:00",
-  "tipo": "carrossel",
-  "imagens": [
-   "nov-dez/midia/2026-11-27_ig_ret_p1.jpg",
-   "nov-dez/midia/2026-11-27_ig_ret_p2.jpg",
-   "nov-dez/midia/2026-11-27_ig_ret_p3.jpg",
-   "nov-dez/midia/2026-11-27_ig_ret_p4.jpg",
-   "nov-dez/midia/2026-11-27_ig_ret_p5.jpg"
-  ],
-  "legenda": "Duas propostas de esquadrias para duas obras da mesma construtora.\n\nFornecedor A: R$ 100 mil, regime regular, R$ 11 mil de crédito.\nFornecedor B: R$ 95 mil, Simples Nacional, R$ 3 mil de crédito.\n\nNa obra no RET, nenhum crédito volta. Vence o B, que custa R$ 5 mil a menos.\nNa obra no regime regular, o crédito entra na conta. Vence o A: R$ 89 mil contra R$ 92 mil.\n\nA partir de 2027, com a reforma tributária, essa conta vai aparecer em toda cotação. Antes de comparar propostas, pergunte: essa obra está no RET?\n\nNúmeros ilustrativos, só para mostrar a lógica. A decisão do regime é da empresa com a contabilidade.\n\nO artigo completo está no blog da dgenny: dgenny.com.br/blog\n\n#dgenny #reformatributaria #construcaocivil #fornecedores #suprimentos",
-  "titulo": "Mesma compra. Decisão diferente."
  },
  {
   "id": "2026-11-28-ig-cliente",
@@ -330,24 +291,19 @@
   "titulo": "IA na construção começa pelas compras. 1º de dezembro, no Conexão CBIC"
  },
  {
-  "id": "2026-11-30-ig-post-erp",
+  "id": "2026-11-30-ig-homologa-4-passos",
   "data": "2026-11-30",
   "hora": "12:00",
-  "tipo": "post",
-  "imagem": "nov-dez/midia/2026-11-17_ig_post_erp.jpg",
-  "legenda": "Toda compra de obra faz esse caminho: o pedido nasce no ERP, a cotação roda no WhatsApp e o resultado precisa voltar para o ERP.\n\nHoje quem leva de um lado para o outro é o comprador, copiando e colando. Com a dgenny, esse meio do caminho acontece sozinho.\n\n#dgenny #compras #suprimentos #construtora",
-  "titulo": "Pedido no ERP, cotação no WhatsApp, mapa de volta no ERP"
- },
- {
-  "id": "2026-11-30-ig-case-lc-reels",
-  "data": "2026-11-30",
-  "hora": "12:00",
-  "tipo": "reels",
-  "video": "nov-dez/midia/2026-11-30_ig_reels_case-lc-tempo-para-negociar.mp4",
-  "capa": "nov-dez/midia/2026-11-30_ig_reels_case-lc-tempo-para-negociar_capa.jpg",
-  "legenda": "\"Antes eu ficava só negociando preço por negociar, porque tem que negociar.\"\n\nQuando o mapa de cotação demora, a conversa com o fornecedor acontece na correria. Com as propostas lado a lado mais cedo, o comprador escolhe a hora: segura dois ou três dias no fim do mês e pede uma condição melhor.\n\nCase LC Engenharia, link na bio.\n\n#dgenny #compras #fornecedores #construcaocivil",
-  "titulo": "Agora sobra tempo para negociar com o fornecedor",
-  "pausado": true
+  "tipo": "carrossel",
+  "imagens": [
+   "nov-dez/midia/2026-11-30_ig_homologa_4-passos_p1.jpg",
+   "nov-dez/midia/2026-11-30_ig_homologa_4-passos_p2.jpg",
+   "nov-dez/midia/2026-11-30_ig_homologa_4-passos_p3.jpg",
+   "nov-dez/midia/2026-11-30_ig_homologa_4-passos_p4.jpg",
+   "nov-dez/midia/2026-11-30_ig_homologa_4-passos_p5.jpg"
+  ],
+  "legenda": "Dezembro é o mês de deixar os fornecedores em ordem para a reforma tributária.\n\n4 passos: liste de quem você mais compra, investigue o grau de risco de cada um, trate os de risco médio e alto antes da primeira compra de 2027 e repita com todo fornecedor novo.\n\nO dgenny homologa faz o passo 2 por você:\nhttps://dgenny.com.br/homologacao-fornecedores?utm_source=instagram&utm_medium=social&utm_campaign=homologa_conteudo&utm_content=4-passos-dezembro\n\n#reformatributaria #compras #fornecedores",
+  "titulo": "dgenny homologa: 4 passos para dezembro"
  },
  {
   "id": "2026-12-01-ig-post-erp",
@@ -386,26 +342,22 @@
   "titulo": "Qual ERP a sua construtora usa?"
  },
  {
-  "id": "2026-12-04-ig-case-lc-reels",
-  "data": "2026-12-04",
-  "hora": "12:00",
-  "tipo": "reels",
-  "video": "nov-dez/midia/2026-12-04_ig_reels_case-lc-um-dia-inteiro.mp4",
-  "capa": "nov-dez/midia/2026-12-04_ig_reels_case-lc-um-dia-inteiro_capa.jpg",
-  "legenda": "Equalizar uma lista grande de materiais tomava um dia inteiro da compradora.\n\nHoje leva uma, duas horas. E o tempo é quase o mesmo para uma lista de 5 ou de 90 itens.\n\nCase completo da LC Engenharia no blog, link na bio.\n\n#dgenny #comprasnaconstrucao #produtividade #fornecedores",
-  "titulo": "Um dia inteiro virou uma, duas horas",
-  "pausado": true
- },
- {
-  "id": "2026-12-04-ig-ret-estatico",
+  "id": "2026-12-04-ig-homologa-janeiro",
   "data": "2026-12-04",
   "hora": "12:00",
   "tipo": "post",
-  "imagens": [
-   "nov-dez/midia/2026-12-04_ig_ret_sem_credito.jpg"
-  ],
-  "legenda": "No RET, a nota do fornecedor não gera crédito de imposto. Nem hoje, com PIS e Cofins, nem a partir de 2027, com IBS e CBS.\n\nNa prática, para quem compra para uma obra no RET, o que pesa é o valor final pago ao fornecedor, somado a frete, prazo e perdas.\n\nJá nas obras no regime regular, o crédito entra na conta e o fornecedor em dia faz diferença.\n\nSua equipe de suprimentos sabe o regime de cada obra?\n\n#dgenny #reformatributaria #construcaocivil #suprimentos",
-  "titulo": "No RET, a nota do fornecedor não gera crédito"
+  "imagem": "nov-dez/midia/2026-12-04_ig_homologa_janeiro.jpg",
+  "legenda": "Janeiro está aí, e com ele a primeira compra de 2027 já dentro da reforma tributária.\n\nInvestigue seus fornecedores antes: informe o CNPJ e veja o grau de risco de cada um numa ficha pronta.\n\nTeste grátis com 10 fornecedores:\nhttps://dgenny.com.br/homologacao-fornecedores?utm_source=instagram&utm_medium=social&utm_campaign=homologa_conteudo&utm_content=janeiro\n\n#reformatributaria #compras #fornecedores",
+  "titulo": "dgenny homologa: janeiro está aí"
+ },
+ {
+  "id": "2026-12-04-ig-story-blog-nd-do-fornecedor",
+  "data": "2026-12-04",
+  "hora": "12:05",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/2026-12-04_ig_story_blog_cnd-do-fornecedor.jpg",
+  "legenda": "",
+  "titulo": "Story: novo no blog, undefined (dgenny.com.br/blog/nd-do-fornecedor)"
  },
  {
   "id": "2026-12-05-ig-cliente",
@@ -417,15 +369,14 @@
   "imagem": "nov-dez/midia/2026-12-05_ig_cliente.jpg"
  },
  {
-  "id": "2026-12-07-ig-case-lc-reels",
+  "id": "2026-11-16-ig-case-lc-reels",
   "data": "2026-12-07",
   "hora": "12:00",
   "tipo": "reels",
-  "video": "nov-dez/midia/2026-12-07_ig_reels_case-lc-comprador-na-mesa.mp4",
-  "capa": "nov-dez/midia/2026-12-07_ig_reels_case-lc-comprador-na-mesa_capa.jpg",
-  "legenda": "\"A negociação tem que ficar com o comprador. Não tem como tirar do humano.\"\n\nConcordamos. A dgenny faz o operacional: pede preço, cobra resposta, lê proposta, monta o mapa. A decisão e a conversa final com o fornecedor continuam com quem compra.\n\n#dgenny #compras #comprador #fornecedores",
-  "titulo": "A IA não tira o comprador da mesa",
-  "pausado": true
+  "video": "nov-dez/midia/2026-11-16_ig_reels_case-lc-ordens-de-compra.mp4",
+  "capa": "nov-dez/midia/2026-11-16_ig_reels_case-lc-ordens-de-compra_capa.jpg",
+  "legenda": "Antes da dgenny, o time de compras da LC Engenharia gerava cerca de 80 ordens de compra por semana.\n\nNa primeira semana com a dgenny, foram 150. Hoje são entre 160 e 180, em 40 obras espalhadas por Mato Grosso do Sul.\n\nO case completo está no nosso blog. Link na bio.\n\n#dgenny #comprasnaconstrucao #construcaocivil #fornecedores",
+  "titulo": "De 80 para 180 ordens de compra por semana"
  },
  {
   "id": "2026-12-08-ig-reels-simone",
@@ -458,30 +409,33 @@
   "titulo": "9 minutos até a primeira resposta do fornecedor"
  },
  {
-  "id": "2026-12-11-ig-carrossel",
-  "data": "2026-12-11",
-  "hora": "12:00",
-  "tipo": "carrossel",
-  "imagens": [
-   "nov-dez/midia/2026-12-11_ig_carrossel_p1.jpg",
-   "nov-dez/midia/2026-12-11_ig_carrossel_p2.jpg",
-   "nov-dez/midia/2026-12-11_ig_carrossel_p3.jpg",
-   "nov-dez/midia/2026-12-11_ig_carrossel_p4.jpg",
-   "nov-dez/midia/2026-12-11_ig_carrossel_p5.jpg"
-  ],
-  "legenda": "Numa cotação, cada fornecedor conversa só com você. Ninguém vê a proposta do outro.\n\nDo seu lado, a dgenny junta tudo numa tela só: quem respondeu, quem mandou contraproposta, quem ainda não respondeu, e o preço e o prazo de cada um.\n\nDisputa de verdade, sem expor ninguém. Vale para toda cotação, da reposição pequena à compra estratégica.\n\n#dgenny #compras #fornecedores #cotacao",
-  "titulo": "Os fornecedores não se enxergam. Você enxerga todos."
- },
- {
-  "id": "2026-12-11-ig-case-lc-reels",
+  "id": "2026-11-23-ig-case-lc-reels",
   "data": "2026-12-11",
   "hora": "12:00",
   "tipo": "reels",
-  "video": "nov-dez/midia/2026-12-11_ig_reels_case-lc-achei-que-seria-dificil.mp4",
-  "capa": "nov-dez/midia/2026-12-11_ig_reels_case-lc-achei-que-seria-dificil_capa.jpg",
-  "legenda": "Todo time de compras tem esse receio antes de começar com IA: vai dar trabalho, vou ter que ensinar tudo.\n\nA compradora que mais usa a dgenny na LC Engenharia achou o mesmo. Depois de usar, a resposta foi outra.\n\n#dgenny #comprasnaconstrucao #ia #construcaocivil",
-  "titulo": "Achei que seria muito mais difícil",
-  "pausado": true
+  "video": "nov-dez/midia/2026-11-23_ig_reels_case-lc-250-vezes.mp4",
+  "capa": "nov-dez/midia/2026-11-23_ig_reels_case-lc-250-vezes_capa.jpg",
+  "legenda": "Uma lista de 50 itens. Cinco fornecedores. 250 lançamentos manuais no sistema.\n\nEra assim que o time da LC Engenharia montava cada mapa de cotação. Hoje a dgenny lê as propostas e monta o mapa sozinha, direto no Sienge.\n\nO comprador volta a fazer o que importa: escolher e pedir condição melhor ao fornecedor.\n\n#dgenny #comprasnaconstrucao #mapadecotacao #sienge",
+  "titulo": "250 vezes digitando a mesma coisa"
+ },
+ {
+  "id": "2026-11-27-ig-case-lc-reels",
+  "data": "2026-12-14",
+  "hora": "12:00",
+  "tipo": "reels",
+  "video": "nov-dez/midia/2026-11-27_ig_reels_case-lc-fornecedor-e-a-ia.mp4",
+  "capa": "nov-dez/midia/2026-11-27_ig_reels_case-lc-fornecedor-e-a-ia_capa.jpg",
+  "legenda": "Pergunta que sempre aparece: o fornecedor responde quando quem pede o preço é uma IA?\n\nNa LC Engenharia aconteceram as duas coisas. Um vendedor deixava a IA para depois. Outro passou a responder a dgenny mais rápido do que respondia ao comprador, porque quem responde primeiro vende primeiro.\n\nE você, como acha que seus fornecedores reagiriam?\n\n#dgenny #fornecedores #ia #comprasnaconstrucao",
+  "titulo": "O fornecedor responde para a IA?"
+ },
+ {
+  "id": "2026-12-14-ig-story-blog-egime-tributario-do-fornecedor",
+  "data": "2026-12-14",
+  "hora": "12:05",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/2026-12-14_ig_story_blog_regime-tributario-do-fornecedor.jpg",
+  "legenda": "",
+  "titulo": "Story: novo no blog, undefined (dgenny.com.br/blog/egime-tributario-do-fornecedor)"
  },
  {
   "id": "2026-12-15-ig-carrossel",
@@ -558,6 +512,15 @@
   "titulo": "Fornecedor novo sem passar o dia no Google."
  },
  {
+  "id": "2026-12-22-ig-story-blog-hecklist-fornecedores-reforma",
+  "data": "2026-12-22",
+  "hora": "12:05",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/2026-12-22_ig_story_blog_checklist-fornecedores-reforma.jpg",
+  "legenda": "",
+  "titulo": "Story: novo no blog, undefined (dgenny.com.br/blog/hecklist-fornecedores-reforma)"
+ },
+ {
   "id": "2026-12-23-ig-post",
   "data": "2026-12-23",
   "hora": "12:00",
@@ -615,6 +578,16 @@
   "titulo": "Feliz 2027"
  },
  {
+  "id": "2026-11-30-ig-case-lc-reels",
+  "data": "2027-01-04",
+  "hora": "12:00",
+  "tipo": "reels",
+  "video": "nov-dez/midia/2026-11-30_ig_reels_case-lc-tempo-para-negociar.mp4",
+  "capa": "nov-dez/midia/2026-11-30_ig_reels_case-lc-tempo-para-negociar_capa.jpg",
+  "legenda": "\"Antes eu ficava só negociando preço por negociar, porque tem que negociar.\"\n\nQuando o mapa de cotação demora, a conversa com o fornecedor acontece na correria. Com as propostas lado a lado mais cedo, o comprador escolhe a hora: segura dois ou três dias no fim do mês e pede uma condição melhor.\n\nCase LC Engenharia, link na bio.\n\n#dgenny #compras #fornecedores #construcaocivil",
+  "titulo": "Agora sobra tempo para negociar com o fornecedor"
+ },
+ {
   "id": "2027-01-06-ig-post",
   "data": "2027-01-06",
   "hora": "12:00",
@@ -653,42 +626,6 @@
   "titulo": "O comprador como protagonista."
  },
  {
-  "id": "2026-11-25-ig-story-blog-ornecedor-define-custo-compra",
-  "data": "2026-11-25",
-  "hora": "12:05",
-  "tipo": "story",
-  "imagem": "nov-dez/midia/2026-11-25_ig_story_blog_fornecedor-define-custo-compra.jpg",
-  "legenda": "",
-  "titulo": "Story: novo no blog, undefined (dgenny.com.br/blog/ornecedor-define-custo-compra)"
- },
- {
-  "id": "2026-12-04-ig-story-blog-nd-do-fornecedor",
-  "data": "2026-12-04",
-  "hora": "12:05",
-  "tipo": "story",
-  "imagem": "nov-dez/midia/2026-12-04_ig_story_blog_cnd-do-fornecedor.jpg",
-  "legenda": "",
-  "titulo": "Story: novo no blog, undefined (dgenny.com.br/blog/nd-do-fornecedor)"
- },
- {
-  "id": "2026-12-14-ig-story-blog-egime-tributario-do-fornecedor",
-  "data": "2026-12-14",
-  "hora": "12:05",
-  "tipo": "story",
-  "imagem": "nov-dez/midia/2026-12-14_ig_story_blog_regime-tributario-do-fornecedor.jpg",
-  "legenda": "",
-  "titulo": "Story: novo no blog, undefined (dgenny.com.br/blog/egime-tributario-do-fornecedor)"
- },
- {
-  "id": "2026-12-22-ig-story-blog-hecklist-fornecedores-reforma",
-  "data": "2026-12-22",
-  "hora": "12:05",
-  "tipo": "story",
-  "imagem": "nov-dez/midia/2026-12-22_ig_story_blog_checklist-fornecedores-reforma.jpg",
-  "legenda": "",
-  "titulo": "Story: novo no blog, undefined (dgenny.com.br/blog/hecklist-fornecedores-reforma)"
- },
- {
   "id": "2027-01-08-ig-story-blog-ornecedor-com-pendencia-fiscal",
   "data": "2027-01-08",
   "hora": "12:05",
@@ -696,6 +633,90 @@
   "imagem": "nov-dez/midia/2027-01-08_ig_story_blog_fornecedor-com-pendencia-fiscal.jpg",
   "legenda": "",
   "titulo": "Story: novo no blog, undefined (dgenny.com.br/blog/ornecedor-com-pendencia-fiscal)"
+ },
+ {
+  "id": "2026-12-04-ig-case-lc-reels",
+  "data": "2027-01-11",
+  "hora": "12:00",
+  "tipo": "reels",
+  "video": "nov-dez/midia/2026-12-04_ig_reels_case-lc-um-dia-inteiro.mp4",
+  "capa": "nov-dez/midia/2026-12-04_ig_reels_case-lc-um-dia-inteiro_capa.jpg",
+  "legenda": "Equalizar uma lista grande de materiais tomava um dia inteiro da compradora.\n\nHoje leva uma, duas horas. E o tempo é quase o mesmo para uma lista de 5 ou de 90 itens.\n\nCase completo da LC Engenharia no blog, link na bio.\n\n#dgenny #comprasnaconstrucao #produtividade #fornecedores",
+  "titulo": "Um dia inteiro virou uma, duas horas"
+ },
+ {
+  "id": "2026-11-27-ig-ret-carrossel",
+  "data": "2027-01-12",
+  "hora": "12:00",
+  "tipo": "carrossel",
+  "imagens": [
+   "nov-dez/midia/2026-11-27_ig_ret_p1.jpg",
+   "nov-dez/midia/2026-11-27_ig_ret_p2.jpg",
+   "nov-dez/midia/2026-11-27_ig_ret_p3.jpg",
+   "nov-dez/midia/2026-11-27_ig_ret_p4.jpg",
+   "nov-dez/midia/2026-11-27_ig_ret_p5.jpg"
+  ],
+  "legenda": "Duas propostas de esquadrias para duas obras da mesma construtora.\n\nFornecedor A: R$ 100 mil, regime regular, R$ 11 mil de crédito.\nFornecedor B: R$ 95 mil, Simples Nacional, R$ 3 mil de crédito.\n\nNa obra no RET, nenhum crédito volta. Vence o B, que custa R$ 5 mil a menos.\nNa obra no regime regular, o crédito entra na conta. Vence o A: R$ 89 mil contra R$ 92 mil.\n\nA partir de 2027, com a reforma tributária, essa conta vai aparecer em toda cotação. Antes de comparar propostas, pergunte: essa obra está no RET?\n\nNúmeros ilustrativos, só para mostrar a lógica. A decisão do regime é da empresa com a contabilidade.\n\nO artigo completo está no blog da dgenny: dgenny.com.br/blog\n\n#dgenny #reformatributaria #construcaocivil #fornecedores #suprimentos",
+  "titulo": "Mesma compra. Decisão diferente.",
+  "data_original": "2026-11-27"
+ },
+ {
+  "id": "2026-11-30-ig-post-erp",
+  "data": "2027-01-13",
+  "hora": "12:00",
+  "tipo": "post",
+  "imagem": "nov-dez/midia/2026-11-17_ig_post_erp.jpg",
+  "legenda": "Toda compra de obra faz esse caminho: o pedido nasce no ERP, a cotação roda no WhatsApp e o resultado precisa voltar para o ERP.\n\nHoje quem leva de um lado para o outro é o comprador, copiando e colando. Com a dgenny, esse meio do caminho acontece sozinho.\n\n#dgenny #compras #suprimentos #construtora",
+  "titulo": "Pedido no ERP, cotação no WhatsApp, mapa de volta no ERP",
+  "data_original": "2026-11-30"
+ },
+ {
+  "id": "2026-12-04-ig-ret-estatico",
+  "data": "2027-01-14",
+  "hora": "12:00",
+  "tipo": "post",
+  "imagens": [
+   "nov-dez/midia/2026-12-04_ig_ret_sem_credito.jpg"
+  ],
+  "legenda": "No RET, a nota do fornecedor não gera crédito de imposto. Nem hoje, com PIS e Cofins, nem a partir de 2027, com IBS e CBS.\n\nNa prática, para quem compra para uma obra no RET, o que pesa é o valor final pago ao fornecedor, somado a frete, prazo e perdas.\n\nJá nas obras no regime regular, o crédito entra na conta e o fornecedor em dia faz diferença.\n\nSua equipe de suprimentos sabe o regime de cada obra?\n\n#dgenny #reformatributaria #construcaocivil #suprimentos",
+  "titulo": "No RET, a nota do fornecedor não gera crédito",
+  "data_original": "2026-12-04"
+ },
+ {
+  "id": "2026-12-07-ig-case-lc-reels",
+  "data": "2027-01-15",
+  "hora": "12:00",
+  "tipo": "reels",
+  "video": "nov-dez/midia/2026-12-07_ig_reels_case-lc-comprador-na-mesa.mp4",
+  "capa": "nov-dez/midia/2026-12-07_ig_reels_case-lc-comprador-na-mesa_capa.jpg",
+  "legenda": "\"A negociação tem que ficar com o comprador. Não tem como tirar do humano.\"\n\nConcordamos. A dgenny faz o operacional: pede preço, cobra resposta, lê proposta, monta o mapa. A decisão e a conversa final com o fornecedor continuam com quem compra.\n\n#dgenny #compras #comprador #fornecedores",
+  "titulo": "A IA não tira o comprador da mesa"
+ },
+ {
+  "id": "2026-12-11-ig-case-lc-reels",
+  "data": "2027-01-18",
+  "hora": "12:00",
+  "tipo": "reels",
+  "video": "nov-dez/midia/2026-12-11_ig_reels_case-lc-achei-que-seria-dificil.mp4",
+  "capa": "nov-dez/midia/2026-12-11_ig_reels_case-lc-achei-que-seria-dificil_capa.jpg",
+  "legenda": "Todo time de compras tem esse receio antes de começar com IA: vai dar trabalho, vou ter que ensinar tudo.\n\nA compradora que mais usa a dgenny na LC Engenharia achou o mesmo. Depois de usar, a resposta foi outra.\n\n#dgenny #comprasnaconstrucao #ia #construcaocivil",
+  "titulo": "Achei que seria muito mais difícil"
+ },
+ {
+  "id": "2026-12-11-ig-carrossel",
+  "data": "2027-01-19",
+  "hora": "12:00",
+  "tipo": "carrossel",
+  "imagens": [
+   "nov-dez/midia/2026-12-11_ig_carrossel_p1.jpg",
+   "nov-dez/midia/2026-12-11_ig_carrossel_p2.jpg",
+   "nov-dez/midia/2026-12-11_ig_carrossel_p3.jpg",
+   "nov-dez/midia/2026-12-11_ig_carrossel_p4.jpg",
+   "nov-dez/midia/2026-12-11_ig_carrossel_p5.jpg"
+  ],
+  "legenda": "Numa cotação, cada fornecedor conversa só com você. Ninguém vê a proposta do outro.\n\nDo seu lado, a dgenny junta tudo numa tela só: quem respondeu, quem mandou contraproposta, quem ainda não respondeu, e o preço e o prazo de cada um.\n\nDisputa de verdade, sem expor ninguém. Vale para toda cotação, da reposição pequena à compra estratégica.\n\n#dgenny #compras #fornecedores #cotacao",
+  "titulo": "Os fornecedores não se enxergam. Você enxerga todos.",
+  "data_original": "2026-12-11"
  },
  {
   "id": "2027-01-22-ig-story-blog-omologacao-fornecedores-reforma",
