@@ -274,12 +274,13 @@
  },
  {
   "id": "2026-11-28-ig-cliente",
-  "data": "2026-11-28",
-  "hora": "12:00",
+  "data": "2026-11-27",
+  "hora": "12:43",
   "tipo": "post",
   "legenda": "Para a engenharia, compras é um sistema: ela pede e espera a ordem de compra aparecer. Quando demora, a pergunta vem rápido: \"minha demanda está parada?\".\n\nDo lado de compras, a solicitação não está parada. Está sendo cotada, cobrada e lançada, item por item.\n\nCom a dgenny fazendo a cotação, a resposta para a obra chega antes da pergunta.\n\n#dgenny #compras #suprimentos #construcaocivil",
   "titulo": "A obra pergunta: cadê o meu material?",
-  "imagem": "nov-dez/midia/2026-11-28_ig_cliente.jpg"
+  "imagem": "nov-dez/midia/2026-11-27_ig_cliente_cade-material_v2.jpg",
+  "data_original": "2026-11-28"
  },
  {
   "id": "2026-11-29-ig-cbic-ia-compras",
