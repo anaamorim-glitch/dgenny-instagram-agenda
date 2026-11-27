@@ -80,10 +80,11 @@ def arquivos(item):
 
 
 def url_ok(caminho):
-    tipo = "video/" if caminho.endswith(".mp4") else "image/jpeg"
+    # o raw do GitHub entrega mp4 como application/octet-stream; os Reels de 03/11 e 06/11 saíram assim
+    tipos = ("video/", "application/octet-stream") if caminho.endswith(".mp4") else ("image/jpeg",)
     try:
         with urllib.request.urlopen(urllib.request.Request(BASE + caminho, method="HEAD"), timeout=30) as r:
-            return r.status == 200 and r.headers.get("Content-Type", "").startswith(tipo)
+            return r.status == 200 and r.headers.get("Content-Type", "").startswith(tipos)
     except Exception:
         return False
 
