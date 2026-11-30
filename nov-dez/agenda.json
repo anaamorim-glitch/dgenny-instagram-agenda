@@ -470,7 +470,9 @@
   "tipo": "story",
   "imagem": "nov-dez/midia/2026-12-14_ig_story_blog_regime-tributario-do-fornecedor.jpg",
   "legenda": "",
-  "titulo": "Story: Regime do fornecedor: quem gera crédito na reforma"
+  "titulo": "Story: Regime do fornecedor: quem gera crédito na reforma",
+  "pausado": true,
+  "obs": "programado no Meta Business Suite (só Instagram) para 2026-12-14 12:05; pausado aqui para o robô não publicar em dobro"
  },
  {
   "id": "2026-12-15-ig-carrossel",
