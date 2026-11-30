@@ -413,7 +413,9 @@
   "video": "nov-dez/midia/2026-12-08_ig_reels_simone.mp4",
   "capa": "nov-dez/midia/2026-12-08_ig_reels_simone_capa.jpg",
   "legenda": "Se o seu time de compras atende várias obras ao mesmo tempo, boa parte do dia vai embora em planilha, WhatsApp e mapa de cotação digitado à mão.\n\nA Simone explica como a dgenny assume esse operacional para o comprador analisar e negociar melhor com o fornecedor.\n\n#dgenny #compras #construtora #suprimentos",
-  "titulo": "Quem compra para várias obras ao mesmo tempo."
+  "titulo": "Quem compra para várias obras ao mesmo tempo.",
+  "pausado": true,
+  "obs": "programado no Meta Business Suite (só Instagram) para 2026-12-08 12:00; pausado aqui para o robô não publicar em dobro"
  },
  {
   "id": "2026-12-09-ig-cliente",
