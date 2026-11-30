@@ -367,7 +367,9 @@
   "tipo": "post",
   "imagem": "nov-dez/midia/v2_2026-12-04_homologa-janeiro.jpg",
   "legenda": "Janeiro está aí, e com ele a primeira compra de 2027 já dentro da reforma tributária.\n\nConfira seus fornecedores antes: informe o CNPJ e veja o risco do crédito de cada um numa ficha pronta.\n\nTeste grátis, sem cartão: link na bio.\n\n#reformatributaria #compras #fornecedores",
-  "titulo": "dgenny homologa: janeiro está aí"
+  "titulo": "dgenny homologa: janeiro está aí",
+  "pausado": true,
+  "obs": "programado no Meta Business Suite (só Instagram) para 2026-12-04 12:00; pausado aqui para o robô não publicar em dobro"
  },
  {
   "id": "2026-12-04-ig-story-blog-nd-do-fornecedor",
@@ -376,7 +378,9 @@
   "tipo": "story",
   "imagem": "nov-dez/midia/2026-12-04_ig_story_blog_cnd-do-fornecedor.jpg",
   "legenda": "",
-  "titulo": "Story: CND do fornecedor: o que cada resultado diz"
+  "titulo": "Story: CND do fornecedor: o que cada resultado diz",
+  "pausado": true,
+  "obs": "programado no Meta Business Suite (só Instagram) para 2026-12-04 12:05; pausado aqui para o robô não publicar em dobro"
  },
  {
   "id": "2026-12-05-ig-cliente",
@@ -385,7 +389,9 @@
   "tipo": "post",
   "legenda": "Toda construtora tem lead time combinado com a obra. E toda construtora tem o pedido que chega fora dele.\n\nO urgente em si não é o problema. O problema é que ele para todo o resto: o comprador larga as outras cotações para correr atrás de preço.\n\nCom a dgenny disparando a cotação para vários fornecedores ao mesmo tempo, o urgente anda rápido e o resto não fica para trás.\n\n#dgenny #compras #suprimentos #construcaocivil",
   "titulo": "Pedido urgente, fora do prazo. De novo.",
-  "imagem": "nov-dez/midia/v2_2026-12-05_urgente.jpg"
+  "imagem": "nov-dez/midia/v2_2026-12-05_urgente.jpg",
+  "pausado": true,
+  "obs": "programado no Meta Business Suite (só Instagram) para 2026-12-05 12:00; pausado aqui para o robô não publicar em dobro"
  },
  {
   "id": "2026-11-16-ig-case-lc-reels",
