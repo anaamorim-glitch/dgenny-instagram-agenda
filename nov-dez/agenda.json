@@ -523,7 +523,9 @@
   "video": "nov-dez/midia/2026-12-18_ig_reels_tierre.mp4",
   "capa": "nov-dez/midia/2026-12-18_ig_reels_tierre_capa.jpg",
   "legenda": "Quanto tempo o seu time de compras gasta só organizando cotação?\n\nTierre trabalha com construtoras e vê sempre o mesmo cenário: comprador sobrecarregado, várias obras pedindo material ao mesmo tempo, cada uma controlada de um jeito.\n\nCom a dgenny, as propostas de todas as obras ficam num só lugar, comparadas e prontas para justificar cada compra.\n\n#dgenny #compras #construtora #suprimentos",
-  "titulo": "Quanto tempo o seu time gasta em cotação?"
+  "titulo": "Quanto tempo o seu time gasta em cotação?",
+  "pausado": true,
+  "obs": "programado no Meta Business Suite (só Instagram) para 2026-12-18 12:00; pausado aqui para o robô não publicar em dobro"
  },
  {
   "id": "2026-12-21-ig-carrossel",
