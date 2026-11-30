@@ -554,7 +554,9 @@
   "video": "nov-dez/midia/2026-12-22_ig_reels_rossoni.mp4",
   "capa": "nov-dez/midia/2026-12-22_ig_reels_rossoni_capa.jpg",
   "legenda": "Achar fornecedor novo ainda é um trabalho manual: Google, telefone e conversa com cada empresa.\n\nO Rossoni, CEO da dgenny, explica como a dgenny ajuda o time de compras a encontrar fornecedores, conversar com eles e receber propostas de empresas que você nem conhecia.\n\nTem algum item para o qual você não acha fornecedor? Conta aqui nos comentários.\n\n#dgenny #compras #fornecedores #suprimentos",
-  "titulo": "Fornecedor novo sem passar o dia no Google."
+  "titulo": "Fornecedor novo sem passar o dia no Google.",
+  "pausado": true,
+  "obs": "programado no Meta Business Suite (só Instagram) para 2026-12-22 12:00; pausado aqui para o robô não publicar em dobro"
  },
  {
   "id": "2026-12-22-ig-story-blog-hecklist-fornecedores-reforma",
