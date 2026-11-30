@@ -325,7 +325,9 @@
   "tipo": "post",
   "imagem": "nov-dez/midia/v2_2026-12-01_processo-mesmo.jpg",
   "legenda": "A solicitação continua saindo do ERP. A aprovação continua com quem aprova hoje.\n\nO que muda é o meio: a dgenny cota com os fornecedores pelo WhatsApp e entrega o mapa pronto. O comprador ganha tempo para escolher bem e pedir condição melhor ao fornecedor.\n\n#dgenny #compras #suprimentos #construtora",
-  "titulo": "Seu processo de compras continua o mesmo. Só fica mais rápido."
+  "titulo": "Seu processo de compras continua o mesmo. Só fica mais rápido.",
+  "pausado": true,
+  "obs": "programado no Meta Business Suite (só Instagram) para 2026-12-01 12:00; pausado aqui para o robô não publicar em dobro"
  },
  {
   "id": "2026-12-02-ig-cliente",
@@ -343,7 +345,9 @@
    "nov-dez/midia/v2_2026-12-02_seis-frentes_p6.jpg",
    "nov-dez/midia/v2_2026-12-02_seis-frentes_p7.jpg",
    "nov-dez/midia/v2_2026-12-02_seis-frentes_p8.jpg"
-  ]
+  ],
+  "pausado": true,
+  "obs": "programado no Meta Business Suite (só Instagram) para 2026-12-02 12:00; pausado aqui para o robô não publicar em dobro"
  },
  {
   "id": "2026-12-03-ig-post-erp",
@@ -352,7 +356,9 @@
   "tipo": "post",
   "imagem": "nov-dez/midia/v2_2026-12-03_qual-erp.jpg",
   "legenda": "Conta aqui nos comentários: qual ERP a sua construtora usa para compras?\n\nSe for Sienge, TOTVS, Senior ou UAU, a dgenny já se integra a ele. Ela cota com os fornecedores pelo WhatsApp, monta o mapa e devolve o resultado para o sistema.\n\n#dgenny #compras #suprimentos #construtora",
-  "titulo": "Qual ERP a sua construtora usa?"
+  "titulo": "Qual ERP a sua construtora usa?",
+  "pausado": true,
+  "obs": "programado no Meta Business Suite (só Instagram) para 2026-12-03 12:00; pausado aqui para o robô não publicar em dobro"
  },
  {
   "id": "2026-12-04-ig-homologa-janeiro",
