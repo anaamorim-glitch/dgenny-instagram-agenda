@@ -350,6 +350,18 @@
   "obs": "programado direto no instagram.com (Programar conteúdo, corte Original 4:5) — o Business Suite força carrossel em 1:1"
  },
  {
+  "id": "2026-12-02-story-quarta-blog-s04",
+  "data": "2026-12-02",
+  "hora": "12:30",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/story-quarta_2026-12-02_s04.jpg",
+  "titulo": "Story blog (quarta): Indicadores de compras: quais acompanhar e como calcular",
+  "link": "https://dgenny.com.br/blog/indicadores-de-compras?utm_source=instagram&utm_medium=stories&utm_campaign=blog_indicadores_de_compras",
+  "link_texto": "Leia no blog",
+  "pausado": true,
+  "obs": "programado no Meta Business Suite com figurinha de link (Editar > Mais figurinhas > Link), só Instagram"
+ },
+ {
   "id": "2026-12-03-ig-post-erp",
   "data": "2026-12-03",
   "hora": "12:00",
@@ -429,6 +441,18 @@
   "obs": "programado no Meta Business Suite (só Instagram) para 2026-12-09 12:00; pausado aqui para o robô não publicar em dobro"
  },
  {
+  "id": "2026-12-09-story-quarta-blog-s05",
+  "data": "2026-12-09",
+  "hora": "12:30",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/story-quarta_2026-12-09_s05.jpg",
+  "titulo": "Story blog (quarta): Avaliação de fornecedores: critérios, IQF e o que fazer",
+  "link": "https://dgenny.com.br/blog/avaliacao-de-fornecedores-iqf?utm_source=instagram&utm_medium=stories&utm_campaign=blog_avaliacao_de_fornecedores_iqf",
+  "link_texto": "Leia no blog",
+  "pausado": true,
+  "obs": "programado no Meta Business Suite com figurinha de link (Editar > Mais figurinhas > Link), só Instagram"
+ },
+ {
   "id": "2026-12-10-ig-post",
   "data": "2026-12-10",
   "hora": "12:00",
@@ -503,6 +527,18 @@
   "titulo": "Mais fornecedores na mesa, mais poder de barganha.",
   "pausado": true,
   "obs": "programado no Meta Business Suite (só Instagram) para 2026-12-16 12:00; pausado aqui para o robô não publicar em dobro"
+ },
+ {
+  "id": "2026-12-16-story-quarta-blog-s06",
+  "data": "2026-12-16",
+  "hora": "12:30",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/story-quarta_2026-12-16_s06.jpg",
+  "titulo": "Story blog (quarta): Metas de compras para 2027: como definir com a diretoria",
+  "link": "https://dgenny.com.br/blog/metas-de-compras-2027?utm_source=instagram&utm_medium=stories&utm_campaign=blog_metas_de_compras_2027",
+  "link_texto": "Leia no blog",
+  "pausado": true,
+  "obs": "programado no Meta Business Suite com figurinha de link (Editar > Mais figurinhas > Link), só Instagram"
  },
  {
   "id": "2026-12-17-ig-post",
@@ -646,6 +682,16 @@
   "imagem": "nov-dez/midia/v2_2027-01-06_2417-propostas.jpg"
  },
  {
+  "id": "2027-01-06-story-quarta-blog-s07",
+  "data": "2027-01-06",
+  "hora": "12:30",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/story-quarta_2027-01-06_s07.jpg",
+  "titulo": "Story blog (quarta): Homologação de fornecedores na obra: documentos e visita",
+  "link": "https://dgenny.com.br/blog/homologacao-de-fornecedores?utm_source=instagram&utm_medium=stories&utm_campaign=blog_homologacao_de_fornecedores",
+  "link_texto": "Leia no blog"
+ },
+ {
   "id": "2027-01-07-ig-carrossel",
   "data": "2027-01-07",
   "hora": "12:00",
@@ -718,6 +764,16 @@
   "data_original": "2026-11-30"
  },
  {
+  "id": "2027-01-13-story-quarta-blog-s08",
+  "data": "2027-01-13",
+  "hora": "12:30",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/story-quarta_2027-01-13_s08.jpg",
+  "titulo": "Story blog (quarta): RFI, RFQ e RFP: o que é cada um e quando usar em compras",
+  "link": "https://dgenny.com.br/blog/rfi-rfq-e-rfp?utm_source=instagram&utm_medium=stories&utm_campaign=blog_rfi_rfq_e_rfp",
+  "link_texto": "Leia no blog"
+ },
+ {
   "id": "2026-12-04-ig-ret-estatico",
   "data": "2027-01-14",
   "hora": "12:00",
@@ -764,6 +820,16 @@
   "data_original": "2026-12-11"
  },
  {
+  "id": "2027-01-20-story-quarta-blog-s09",
+  "data": "2027-01-20",
+  "hora": "12:30",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/story-quarta_2027-01-20_s09.jpg",
+  "titulo": "Story blog (quarta): Como negociar com o fornecedor: plano, BATNA e concessões",
+  "link": "https://dgenny.com.br/blog/plano-de-negociacao-com-fornecedor?utm_source=instagram&utm_medium=stories&utm_campaign=blog_plano_de_negociacao_com_fornecedor",
+  "link_texto": "Leia no blog"
+ },
+ {
   "id": "2027-01-22-ig-story-blog-omologacao-fornecedores-reforma",
   "data": "2027-01-22",
   "hora": "12:05",
@@ -771,5 +837,95 @@
   "imagem": "nov-dez/midia/2027-01-22_ig_story_blog_homologacao-fornecedores-reforma.jpg",
   "legenda": "",
   "titulo": "Story: Homologação na reforma: da planilha à base viva"
+ },
+ {
+  "id": "2027-01-27-story-quarta-blog-s10",
+  "data": "2027-01-27",
+  "hora": "12:30",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/story-quarta_2027-01-27_s10.jpg",
+  "titulo": "Story blog (quarta): Make or buy na obra: comprar pronto ou produzir em casa?",
+  "link": "https://dgenny.com.br/blog/make-or-buy-na-obra?utm_source=instagram&utm_medium=stories&utm_campaign=blog_make_or_buy_na_obra",
+  "link_texto": "Leia no blog"
+ },
+ {
+  "id": "2027-02-03-story-quarta-blog-s11",
+  "data": "2027-02-03",
+  "hora": "12:30",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/story-quarta_2027-02-03_s11.jpg",
+  "titulo": "Story blog (quarta): Spend analysis: como achar onde está o dinheiro de compras",
+  "link": "https://dgenny.com.br/blog/spend-analysis-em-compras?utm_source=instagram&utm_medium=stories&utm_campaign=blog_spend_analysis_em_compras",
+  "link_texto": "Leia no blog"
+ },
+ {
+  "id": "2027-02-10-story-quarta-blog-s12",
+  "data": "2027-02-10",
+  "hora": "12:30",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/story-quarta_2027-02-10_s12.jpg",
+  "titulo": "Story blog (quarta): Prazo ou desconto à vista: qual vale mais para a construtora",
+  "link": "https://dgenny.com.br/blog/prazo-ou-desconto-a-vista?utm_source=instagram&utm_medium=stories&utm_campaign=blog_prazo_ou_desconto_a_vista",
+  "link_texto": "Leia no blog"
+ },
+ {
+  "id": "2027-02-17-story-quarta-blog-s13",
+  "data": "2027-02-17",
+  "hora": "12:30",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/story-quarta_2027-02-17_s13.jpg",
+  "titulo": "Story blog (quarta): SRM: como transformar fornecedor estratégico em parceiro",
+  "link": "https://dgenny.com.br/blog/srm-fornecedores-criticos?utm_source=instagram&utm_medium=stories&utm_campaign=blog_srm_fornecedores_criticos",
+  "link_texto": "Leia no blog"
+ },
+ {
+  "id": "2027-02-24-story-quarta-blog-s14",
+  "data": "2027-02-24",
+  "hora": "12:30",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/story-quarta_2027-02-24_s14.jpg",
+  "titulo": "Story blog (quarta): Especificação técnica: pedido que gera cotações comparáveis",
+  "link": "https://dgenny.com.br/blog/especificacao-tecnica-de-materiais?utm_source=instagram&utm_medium=stories&utm_campaign=blog_especificacao_tecnica_de_materiais",
+  "link_texto": "Leia no blog"
+ },
+ {
+  "id": "2027-03-03-story-quarta-blog-s15",
+  "data": "2027-03-03",
+  "hora": "12:30",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/story-quarta_2027-03-03_s15.jpg",
+  "titulo": "Story blog (quarta): Inteligência emocional do comprador: como lidar com pressão",
+  "link": "https://dgenny.com.br/blog/inteligencia-emocional-do-comprador?utm_source=instagram&utm_medium=stories&utm_campaign=blog_inteligencia_emocional_do_comprador",
+  "link_texto": "Leia no blog"
+ },
+ {
+  "id": "2027-03-10-story-quarta-blog-s16",
+  "data": "2027-03-10",
+  "hora": "12:30",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/story-quarta_2027-03-10_s16.jpg",
+  "titulo": "Story blog (quarta): Gestão por categoria: time e estratégia por família de itens",
+  "link": "https://dgenny.com.br/blog/gestao-por-categoria-em-compras?utm_source=instagram&utm_medium=stories&utm_campaign=blog_gestao_por_categoria_em_compras",
+  "link_texto": "Leia no blog"
+ },
+ {
+  "id": "2027-03-17-story-quarta-blog-s17",
+  "data": "2027-03-17",
+  "hora": "12:30",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/story-quarta_2027-03-17_s17.jpg",
+  "titulo": "Story blog (quarta): Orçado x realizado: como compras acompanha o desvio da obra",
+  "link": "https://dgenny.com.br/blog/orcado-x-realizado-em-compras?utm_source=instagram&utm_medium=stories&utm_campaign=blog_orcado_x_realizado_em_compras",
+  "link_texto": "Leia no blog"
+ },
+ {
+  "id": "2027-03-24-story-quarta-blog-s18",
+  "data": "2027-03-24",
+  "hora": "12:30",
+  "tipo": "story",
+  "imagem": "nov-dez/midia/story-quarta_2027-03-24_s18.jpg",
+  "titulo": "Story blog (quarta): Contrato de fornecimento: cláusulas para conferir antes",
+  "link": "https://dgenny.com.br/blog/contrato-de-fornecimento-clausulas?utm_source=instagram&utm_medium=stories&utm_campaign=blog_contrato_de_fornecimento_clausulas",
+  "link_texto": "Leia no blog"
  }
 ]
