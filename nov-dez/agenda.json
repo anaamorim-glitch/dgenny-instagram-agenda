@@ -565,7 +565,9 @@
   "tipo": "story",
   "imagem": "nov-dez/midia/2026-12-22_ig_story_blog_checklist-fornecedores-reforma.jpg",
   "legenda": "",
-  "titulo": "Story: Checklist: fornecedores prontos para 2027"
+  "titulo": "Story: Checklist: fornecedores prontos para 2027",
+  "pausado": true,
+  "obs": "programado no Meta Business Suite (só Instagram) para 2026-12-22 12:05; pausado aqui para o robô não publicar em dobro"
  },
  {
   "id": "2026-12-23-ig-post",
