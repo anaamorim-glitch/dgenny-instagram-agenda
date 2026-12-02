@@ -662,7 +662,9 @@
   "tipo": "post",
   "legenda": "Que 2027 traga boas negociações, fornecedores parceiros e obras no prazo.\n\nFeliz ano novo, da equipe dgenny.\n\n#dgenny #feliz2027 #compras #construcaocivil",
   "titulo": "Feliz 2027",
-  "imagem": "nov-dez/midia/v2_2026-12-30_feliz-2027.jpg"
+  "imagem": "nov-dez/midia/v2_2026-12-30_feliz-2027.jpg",
+  "pausado": true,
+  "obs": "programado no Meta Business Suite (só Instagram) para 2026-12-30 12:00; pausado aqui para o robô não publicar em dobro"
  },
  {
   "id": "2026-11-30-ig-case-lc-reels",
