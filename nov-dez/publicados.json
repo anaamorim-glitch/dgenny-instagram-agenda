@@ -166,5 +166,17 @@
     "link": "https://www.instagram.com/stories/dgenny.ai/",
     "publicado_em": "2026-12-04T12:05-03:00",
     "obs": "story com link (ND do fornecedor); saiu da lista de programados do Business Suite"
+  },
+  {
+    "id": "2026-12-04-ig-construmeet-post",
+    "link": "https://www.instagram.com/p/DginqrcANaD/",
+    "publicado_em": "2026-12-04T18:00-03:00",
+    "obs": "post Construmeet (palestrante confirmado)"
+  },
+  {
+    "id": "2026-12-04-story-construmeet",
+    "link": "https://www.instagram.com/stories/dgenny.ai/",
+    "publicado_em": "2026-12-04T18:05-03:00",
+    "obs": "story Construmeet com link Sympla; saiu da lista de programados"
   }
 ]
