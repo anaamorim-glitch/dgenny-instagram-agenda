@@ -986,5 +986,16 @@
     "imagem": "nov-dez/midia/2026-12-09_construmeet_story.jpg",
     "pausado": true,
     "obs": "programado no Meta Business Suite (só Instagram) para 2026-12-09 07:55 com artes v7 (identidade do evento) aprovadas pela Ana em 02/12 | horário mudado de 18:00 para 07:55 em 07/12 (Reprogramar no Meta), pedido da Ana: postar entre 7h30 e 8h"
+  },
+  {
+    "id": "2026-12-09-story-construmeet-rossoni-17h",
+    "data": "2026-12-09",
+    "hora": "17:00",
+    "tipo": "story",
+    "titulo": "Story Construmeet: é amanhã, Rodrigo Rossoni (arte estilo Pipefy)",
+    "link": "https://www.sympla.com.br/evento/construcao-e-venda-inteligente-2027/3656743?utm_source=instagram&utm_medium=stories&utm_campaign=construmeet",
+    "link_texto": "Inscreva-se",
+    "pausado": true,
+    "obs": "criado e aprovado pela Ana em 08/12; programado no Meta Business Suite (só Instagram) para 09/12 17:00 com figurinha de link \"Inscreva-se\" abaixo do texto; arte em Downloads/linkedin-construmeet-rossoni/story_rossoni_construmeet_09-12_17h.jpg"
   }
 ]
