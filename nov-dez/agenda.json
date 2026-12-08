@@ -685,7 +685,9 @@
     "tipo": "post",
     "legenda": "2.417 propostas de fornecedor que ninguém precisou digitar.\n\nNa ATR Incorporadora, 79% delas foram lidas direto da conversa no WhatsApp e equalizadas item a item pela dgenny.\n\nO tempo que ia para a digitação agora vai para a análise.\n\n#dgenny #compras #fornecedores #construcaocivil",
     "titulo": "2.417 propostas que ninguém precisou digitar",
-    "imagem": "nov-dez/midia/v2_2027-01-06_2417-propostas.jpg"
+    "imagem": "nov-dez/midia/v2_2027-01-06_2417-propostas.jpg",
+    "pausado": true,
+    "obs": "programado no Meta Business Suite (só Instagram) para 2027-01-06 07:40 em 08/12; pausado aqui para o robô não publicar em dobro"
   },
   {
     "id": "2027-01-06-story-quarta-blog-s07",
@@ -695,7 +697,9 @@
     "imagem": "nov-dez/midia/story-quarta_2027-01-06_s07.jpg",
     "titulo": "Story blog (quarta): Homologação de fornecedores na obra: documentos e visita",
     "link": "https://dgenny.com.br/blog/homologacao-de-fornecedores?utm_source=instagram&utm_medium=stories&utm_campaign=blog_homologacao_de_fornecedores",
-    "link_texto": "Leia no blog"
+    "link_texto": "Leia no blog",
+    "pausado": true,
+    "obs": "programado no Meta Business Suite com figurinha de link (Editar > Mais figurinhas > Link, abaixo de \"Toque no link\") para 2027-01-06 07:50 em 08/12; pausado aqui"
   },
   {
     "id": "2027-01-07-ig-carrossel",
